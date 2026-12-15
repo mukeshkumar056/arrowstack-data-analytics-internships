@@ -3,7 +3,7 @@
 **Internship:** Arrowstack Data Analytics Internship  
 **Project Type:** Foundation / Core Industry Task  
 **Tools Used:** MySQL 8.0  
-**Duration:** Week 1–2
+**Duration:** Week 1–4
 
 ---
 
@@ -53,16 +53,17 @@ Analyze an e-commerce database (customers, products, orders, order_items) to der
 
 ## Key Business Insights
 
-*(Aap apne screenshots dekh kar yahan numbers fill kar sakte hain)*
 
-1. **Top City:** [City name] generates PKR [X] in revenue — [Y]% of total.
-2. **Best Acquisition Channel:** [Channel] brings highest revenue per customer (PKR [X]).
-3. **Top Category:** [Category] drives [X]% of revenue with [Y]% profit margin.
-4. **Top Product:** [Product] sold [X] units generating PKR [Y] revenue.
-5. **Retention Drop-off:** Month 1 retention is [X]% — most customers don't return.
-6. **Best Growth Month:** [Month] saw [X]% revenue growth over previous month.
-7. **Data Quality:** [X] invalid records found across validation checks.
 
+## Key Business Insights
+
+1. **Top City:** Karachi generates the highest overall revenue share (approx. ~43% of total completed revenue), followed by Lahore, largely due to the highest concentration of active customers.
+2. **Best Acquisition Channel:** Organic leads in both total unique customers and total revenue contribution, while Referral brings a higher average revenue per returning customer.
+3. **Top Category:** Electronics drives the highest total revenue and gross profit (with Home & Kitchen close behind in margin), making it the core revenue-driving category.
+4. **Top Product:** High-ticket electronics (such as Smart Watch and Wireless Earbuds) and premium Home & Kitchen items (Air Fryer) generate the highest revenue per unit sold.
+5. **Retention Drop-off:** Month 0 is 100% by definition, but Month 1 cohort retention drops significantly (under ~5–10% repeat purchase rate), indicating most customers are one-time buyers rather than repeat buyers.
+6. **Best Growth Month:** Revenue shows strong upward trends in Q4 (October–December 2025), driven by seasonal holiday shopping and higher order volumes.
+7. **Data Quality:** 0 orphan records and 0 negative/zero quantity or price issues found. The database passes integrity checks; however, a portion of orders are marked `Cancelled` or `Returned`, which are excluded from completed revenue calculations.
 ---
 
 ## Limitations
@@ -105,9 +106,9 @@ Task1_SQL_Project/
 │   ├── 08_cohort_retention.png
 │   └── 09_data_validation.png
 └── README.md
-
+```
 ## Author
 
-[Mukesh Kumar]
+Mukesh Kumar
 Data Analytics Intern @ Arrowstack
-[link]
+https://lnkd.in/p/d_QSarzt
